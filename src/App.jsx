@@ -1,3 +1,4 @@
+import { INITIAL_WORDS } from './words';
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import {
   BookOpen,
